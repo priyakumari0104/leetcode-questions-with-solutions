@@ -324,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1563-stone-game-v](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1563-stone-game-v) |
 | [1598-crawler-log-folder](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1598-crawler-log-folder) |
+| [1672-richest-customer-wealth](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1672-richest-customer-wealth) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1929-concatenation-of-array) |
@@ -689,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [1672-richest-customer-wealth](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1672-richest-customer-wealth) |
 ## Counting
 |  |
 | ------- |
