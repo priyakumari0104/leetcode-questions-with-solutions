@@ -1,8 +1,9 @@
 class Solution {
-    public void rotate(int nums[],int start,int end){
+    public static void roll(int nums[],int start,int end){
         if(start>end){
-            return;
-        }while(start<=end){
+            return ;
+        }
+        while(start<end){
             int temp=nums[start];
             nums[start]=nums[end];
             nums[end]=temp;
@@ -11,10 +12,10 @@ class Solution {
         }
     }
     public void rotate(int[] nums, int k) {
-    k=k%nums.length;
-       rotate(nums,0,nums.length-1);
-       rotate(nums,0,k-1);
-       rotate(nums,k,nums.length-1);
+         int n=nums.length;
+         k=k%n;
+         roll(nums,0,n-1);
+         roll(nums,0,k-1);
+         roll(nums,k,n-1);
     }
-    
-    }
+}
