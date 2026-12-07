@@ -1,7 +1,8 @@
 class Solution {
     public int singleNumber(int[] nums) {
         int res=0;
-        for(int i=0;i<nums.length;i++){
+        int n=nums.length;
+        for(int i=0;i<n;i++){
             res=res^nums[i];
         }
         return res;
