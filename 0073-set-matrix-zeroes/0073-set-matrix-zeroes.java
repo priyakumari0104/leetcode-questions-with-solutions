@@ -1,50 +1,32 @@
 class Solution {
     public void setZeroes(int[][] matrix) {
-       int m=matrix.length;
-       int n=matrix[0].length;
-       boolean firstr=false;
-       boolean firstc=false;
-       for(int i=0;i<m;i++){
-        if(matrix[i][0]==0){
-            firstr=true;
+        int n=matrix.length;
+        int m=matrix[0].length;
+        boolean firstr[]=new boolean[n];
+        boolean firstc[]=new boolean[m];
+        Arrays.fill(firstr,false);
+        Arrays.fill(firstc,false);
+        for(int i=0;i<n;i++){
+            for(int j=0;j<m;j++){
+                if(matrix[i][j]==0){
+                    firstr[i]=true;
+                    firstc[j]=true;
+                }
+            }
         }
-       }
-       for(int j=0;j<n;j++){
-        if(matrix[0][j]==0){
-            firstc=true;
+        for(int i=0;i<n;i++){
+            if(firstr[i]==true){
+                for(int j=0;j<m;j++){
+                    matrix[i][j]=0;
+                }
+            }
         }
-       }
-    for(int i=1;i<m;i++){
-        for(int j=1;j<n;j++){
-            if(matrix[i][j]==0){
-                matrix[i][0]=0;
-                matrix[0][j]=0;
+        for(int j=0;j<m;j++){
+            if(firstc[j]==true){
+                for(int i=0;i<n;i++){
+                    matrix[i][j]=0;
+                }
             }
         }
     }
-    for(int i=1;i<m;i++){
-        if(matrix[i][0]==0){
-            for(int j=1;j<n;j++){
-                matrix[i][j]=0;
-            }
-        }
-    }
-    for(int j=1;j<n;j++){
-        if(matrix[0][j]==0){
-            for(int i=1;i<m;i++){
-                matrix[i][j]=0;
-            }
-        }
-    }
-    if(firstr){
-        for(int i=0;i<m;i++){
-            matrix[i][0]=0;
-        }
-    }if(firstc){
-        for(int j=0;j<n;j++){
-            matrix[0][j]=0;
-        }
-    }
-    }
-    
 }
