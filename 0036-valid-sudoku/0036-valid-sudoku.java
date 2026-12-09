@@ -4,17 +4,17 @@ class Solution {
         Set<Character>col[]=new HashSet[9];
         Set<Character>dia[]=new HashSet[9];
         for(int i=0;i<9;i++){
-            row[i]=new HashSet<>();
-            col[i]=new HashSet<>();
-            dia[i]=new HashSet<>();
+             row[i]=new HashSet<>();
+             col[i]=new HashSet<>();
+             dia[i]=new HashSet<>();
         }
         for(int i=0;i<9;i++){
             for(int j=0;j<9;j++){
-                if(board[i][j]=='.'){
+                char ch=board[i][j];
+                if(ch=='.'){
                     continue;
                 }
                 int boxidx=(i/3)*3+(j/3);
-                char ch=board[i][j];
                 if(row[i].contains(ch)||col[j].contains(ch)||dia[boxidx].contains(ch)){
                     return false;
                 }
