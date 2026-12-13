@@ -7,9 +7,9 @@ class TimeMap {
         this.time=time;
     }
  }
- HashMap<String,ArrayList<Pair>> map;
+ HashMap<String,ArrayList<Pair>>map;
     public TimeMap() {
-       map=new HashMap<>(); 
+        map=new HashMap<>();
     }
     
     public void set(String key, String value, int timestamp) {
@@ -23,20 +23,21 @@ class TimeMap {
         if(!map.containsKey(key)){
             return "";
         }
-        ArrayList<Pair>arr=map.get(key);
-        int start=0;
-        int end=arr.size()-1;
+        ArrayList<Pair>list=map.get(key);
         String ans="";
+        
+        int start=0;
+        int end=list.size()-1;
         while(start<=end){
             int mid=start+(end-start)/2;
-            if(arr.get(mid).time<=timestamp){
-                ans=arr.get(mid).value;
+            if(list.get(mid).time<=timestamp){
+                ans=list.get(mid).value;
                 start=mid+1;
             }else{
                 end=mid-1;
             }
         }
-        return  ans;
+        return ans;
     }
 }
 
