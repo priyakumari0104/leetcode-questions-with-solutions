@@ -2,35 +2,37 @@ class Solution {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
         int n=nums1.length;
         int m=nums2.length;
-        int i=0;
-        int j=0;
-        int k=0;
-        int ans[]=new int[m+n];
-        while(i<n && j<m){
-             if(nums1[i]<=nums2[j]){
-                ans[k]=nums1[i];
-                i++;
-                k++;
-             }else if(nums2[j]<=nums1[i]){
-                ans[k]=nums2[j];
-                j++;
-                k++;
+        if(n>m){
+             return findMedianSortedArrays(nums2,nums1);
+        }
+        int start=0;
+        int end=n;
+        int leftsize=(n+m+1)/2;
+        while(start<=end){
+             int mid1=start+(end-start)/2;
+             int mid2=leftsize-mid1;
+             int maxleft1 = (mid1 == 0)
+                    ? Integer.MIN_VALUE : nums1[mid1 - 1];
+
+            int minright1 = (mid1 == n)
+                    ? Integer.MAX_VALUE : nums1[mid1];
+
+            int maxleft2 = (mid2 == 0)
+                    ? Integer.MIN_VALUE : nums2[mid2 - 1];
+
+            int minright2 = (mid2 == m)
+                    ? Integer.MAX_VALUE : nums2[mid2];
+             if(maxleft1<=minright2&&maxleft2<=minright1){
+                 if((n+m)%2!=0){
+                    return Math.max(maxleft1,maxleft2);
+                 }
+                 return (double)((Math.max(maxleft1,maxleft2)+Math.min(minright1,minright2))/2.0);
+             }else if(maxleft1>minright2){
+                end=mid1-1;
+             }else{
+                start=mid1+1;
              }
         }
-        while(i<n){
-            ans[k]=nums1[i];
-            i++;
-            k++;
-        }
-        while(j<m){
-            ans[k]=nums2[j];
-            j++;
-            k++;
-        }
-        int total=n+m;
-       if(total%2==0){
-        return(ans[total/2]+ans[(total-1)/2])/2.0;
-       }
-       return(ans[total/2]);
+        return 0.0;
     }
 }
