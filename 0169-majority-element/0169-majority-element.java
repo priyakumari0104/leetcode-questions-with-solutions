@@ -13,15 +13,16 @@ class Solution {
                 count--;
             }
         }
-        int count1=0;
+        count=0;
         for(int i=0;i<n;i++){
             if(nums[i]==ele){
-                count1++;
+                count++;
             }
         }
-        if(count1>n/2){
+        if(count>=n/2){
             return ele;
+        }else{
+            return -1;
         }
-        return -1;
     }
 }
