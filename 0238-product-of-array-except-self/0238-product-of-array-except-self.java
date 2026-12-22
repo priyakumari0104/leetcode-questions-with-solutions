@@ -5,7 +5,7 @@ class Solution {
         int leftmax=1;
         for(int i=0;i<n;i++){
             ans[i]=leftmax;
-            leftmax=nums[i]*leftmax;
+            leftmax=leftmax*nums[i];
         }
         leftmax=1;
         for(int i=n-1;i>=0;i--){
