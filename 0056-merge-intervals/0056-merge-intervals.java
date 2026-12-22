@@ -8,30 +8,31 @@ class Solution {
         }
     }
     public int[][] merge(int[][] intervals) {
-        List<Pair>list=new ArrayList<>();
-        int n=intervals.length;
+        ArrayList<Pair>list=new ArrayList<>();
         Arrays.sort(intervals,(a,b)->Integer.compare(a[0],b[0]));
-        int start=intervals[0][0];
-        int end=intervals[0][1];
+        int start1=intervals[0][0];
+        int end1=intervals[0][1];
+        int n=intervals.length;
         for(int i=1;i<n;i++){
-           int st2=intervals[i][0];
-           int end2=intervals[i][1];
-           if(st2<=end){
-            end=Math.max(end,end2);
-           }else{
-        
-            list.add(new Pair(start,end));
-            start=st2;
-            end=end2;
-           }
+            int st2=intervals[i][0];
+            int end2=intervals[i][1];
+            if(st2<=end1){
+                end1=Math.max(end1,end2);
+            }else{
+                Pair temp=new Pair(start1,end1);
+                list.add(temp);
+                start1=st2;
+                end1=end2;
+            }
         }
-        list.add(new Pair(start,end));
-        int x=list.size();
-        int ans[][]=new int[x][2];
-        for(int i=0;i<x;i++){
-            ans[i][0]=list.get(i).first;
-            ans[i][1]=list.get(i).sec;
-        }
-        return ans;
+        list.add(new Pair(start1,end1));
+      int ans[][]=new int[list.size()][2];
+      int i=0;
+      for( Pair p:list){
+        ans[i][0]=p.first;
+        ans[i][1]=p.sec;
+        i++;
+      }
+      return ans;
     }
 }
