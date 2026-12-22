@@ -1,22 +1,21 @@
 class Solution {
-    public void change(int left,int right,int nums[]){
-        if(left>right){
+    public void change(int start,int end,int nums[]){
+        if(start>end){
             return;
         }
-        while(left<right){
-            int temp=nums[left];
-            nums[left]=nums[right];
-            nums[right]=temp;
-            left++;
-            right--;
+        while(start<end){
+            int temp=nums[start];
+            nums[start]=nums[end];
+            nums[end]=temp;
+            start++;
+            end--;
         }
-        return;
     }
     public void rotate(int[] nums, int k) {
-        k=k%nums.length;
-        int n=nums.length;
-        change(0,n-1,nums);
-        change(0,k-1,nums);
-        change(k,n-1,nums);
+         int n=nums.length;
+          k=k%n;
+         change(0,n-1,nums);
+         change(0,k-1,nums);
+         change(k,n-1,nums);
     }
 }
