@@ -7,13 +7,15 @@ class Solution {
         int right=0;
         HashMap<Character,Integer>map=new HashMap<>();
         while(right<n){
-            map.put(s.charAt(right),map.getOrDefault(s.charAt(right),0)+1);
-            maxf=Math.max(maxf,map.get(s.charAt(right)));
+            char r=s.charAt(right);
+            map.put(r,map.getOrDefault(r,0)+1);
+            maxf=Math.max(maxf,map.get(r));
             while((right-left+1)-maxf>k){
-                map.put(s.charAt(left),map.getOrDefault(s.charAt(left),0)-1);
+                char l=s.charAt(left);
+                map.put(l,map.getOrDefault(l,0)-1);
                 left++;
             }
-            maxlen=Math.max(right-left+1,maxlen);
+            maxlen=Math.max(maxlen,(right-left+1));
             right++;
         }
         return maxlen;
