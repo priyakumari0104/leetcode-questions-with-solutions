@@ -7,29 +7,29 @@ class Solution {
         }
         int freq[]=new int[26];
         for(int i=0;i<n;i++){
-            int val=(int) s1.charAt(i)-'a';
+            int val=s1.charAt(i)-'a';
             freq[val]++;
         }
-        String str=s2.substring(0,n);
+        String sm=s2.substring(0,n);
         int temp[]=new int[26];
         for(int i=0;i<n;i++){
-            int val=(int)str.charAt(i)-'a';
+            int val=sm.charAt(i)-'a';
             temp[val]++;
         }
         int left=0;
         int right=n;
         while(right<=m){
-            if(Arrays.equals(temp,freq)){
+            if(Arrays.equals(freq,temp)){
                 return true;
             }
             if(right==m){
                 break;
             }
-            int leftval=s2.charAt(left)-'a';
-            temp[leftval]--;
+            int le=s2.charAt(left)-'a';
+            temp[le]--;
             left++;
-            int rightval=s2.charAt(right)-'a';
-            temp[rightval]++;
+            int re=s2.charAt(right)-'a';
+            temp[re]++;
             right++;
         }
         return false;
