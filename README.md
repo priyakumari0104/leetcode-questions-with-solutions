@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0647-palindromic-substrings) |
 | [0686-repeated-string-match](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0686-repeated-string-match) |
 | [0981-time-based-key-value-store](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0981-time-based-key-value-store) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0518-coin-change-ii) |
+| [0647-palindromic-substrings](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1140-stone-game-ii) |
