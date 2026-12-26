@@ -1,5 +1,5 @@
 class Solution {
-    public int findval(int a,int b,String op){
+    public static int find(String op,int a,int b){
         switch(op){
             case "+":
             return a+b;
@@ -17,12 +17,12 @@ class Solution {
         Stack<Integer>st=new Stack<>();
         for(int i=0;i<n;i++){
             String ch=tokens[i];
-            if(!ch.equals("+")&&!ch.equals("-")&&!ch.equals("/")&&!ch.equals("*")){
+            if(!ch.equals("+")&&!ch.equals("-")&&!ch.equals("*")&&!ch.equals("/")){
                 st.push(Integer.parseInt(ch));
             }else{
                 int left=st.pop();
                 int right=st.pop();
-                int res=findval(right,left,ch);
+                int res=find(ch,right,left);
                 st.push(res);
             }
         }
