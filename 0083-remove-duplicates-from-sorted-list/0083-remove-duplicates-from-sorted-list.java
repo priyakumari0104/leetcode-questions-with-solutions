@@ -14,19 +14,18 @@ class Solution {
             return head;
         }
         ListNode temp=head.next;
-        ListNode prev=head;
+        ListNode curr=head;
+        ListNode prev=curr;
         while(temp!=null){
-            if(prev.val==temp.val){
-                prev.next=temp.next;
+            if(temp.val!=curr.val){
+                curr.next=temp;
+                curr=temp;
                 temp=temp.next;
-            
             }else{
-                prev=temp;
                 temp=temp.next;
             }
-        
-           
         }
-        return head;
+        curr.next=null;
+        return prev;
     }
 }
