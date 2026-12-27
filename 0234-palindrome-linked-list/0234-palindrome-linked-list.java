@@ -10,27 +10,29 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        Stack <Integer> newst=new Stack<>();
+        Stack<Integer>st=new Stack<>();
         ListNode temp=head;
         while(temp!=null){
-            newst.push(temp.val);
+            st.push(temp.val);
             temp=temp.next;
         }
-        ListNode list2 =new ListNode(Integer.MIN_VALUE);
+        ListNode list2=new ListNode(Integer.MIN_VALUE);
         ListNode ptr=list2;
-        while(!newst.isEmpty()){
-            ptr.next=new ListNode(newst.pop());
+        while(st.size()!=0){
+            ListNode nd=new ListNode(st.pop());
+            ptr.next=nd;
             ptr=ptr.next;
         }
         temp=head;
-        ptr=list2;
-        while(temp!=null){
-            if(temp.val==ptr.next.val){
+        ptr=list2.next;
+        while(temp.next!=null){
+            if(temp.val==ptr.val){
                 temp=temp.next;
                 ptr=ptr.next;
             }else{
                 return false;
             }
+
         }
         return true;
     }
