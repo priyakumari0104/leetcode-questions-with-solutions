@@ -18,7 +18,7 @@ class Solution {
         HashMap<Node,Node>map=new HashMap<>();
         Node temp=head;
         Node newhead=null;
-        Node prev=newhead;
+        Node prev=null;
         while(temp!=null){
             Node curr=new Node(temp.val);
             map.put(temp,curr);
