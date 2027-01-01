@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0567-permutation-in-string) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1140-stone-game-ii) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0682-baseball-game) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
