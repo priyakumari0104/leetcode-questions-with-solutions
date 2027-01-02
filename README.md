@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0414-third-maximum-number) |
 | [0853-car-fleet](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0853-car-fleet) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0322-coin-change) |
+| [0414-third-maximum-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0496-next-greater-element-i) |
