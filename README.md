@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0853-car-fleet) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0322-coin-change) |
 | [0414-third-maximum-number](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0503-next-greater-element-ii) |
@@ -660,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0455-assign-cookies](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0455-assign-cookies) |
 | [1386-cinema-seat-allocation](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1927-sum-game](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/2029-stone-game-ix) |
@@ -780,6 +784,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/priyakumari0104/leetcode-questions-with-solutions/tree/master/0455-assign-cookies) |
 ## Pigeonhole Principle
 |  |
 | ------- |
